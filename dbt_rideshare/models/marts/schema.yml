@@ -1,0 +1,26 @@
+version: 2
+
+models:
+  - name: mart_revenue
+    description: "Daily/monthly revenue by cab type and service tier"
+
+  - name: mart_customer
+    description: "Customer demand patterns by time, location, and cab type"
+
+  - name: mart_route_demand
+    description: "Most popular routes with pricing dynamics and peak/off-peak splits"
+
+  - name: mart_surge_pricing
+    description: "Surge pricing analysis — when and where it hits hardest"
+
+  - name: mart_weather_impact
+    description: "How weather conditions affect ride pricing and demand"
+
+  - name: mart_ride_distances
+    description: "Distance bucket analysis with pricing efficiency metrics"
+
+  - name: mart_hourly_patterns
+    description: "Hour-by-hour demand, pricing, and surge patterns"
+
+  - name: mart_cab_comparison
+    description: "Uber vs Lyft head-to-head comparison across all metrics"

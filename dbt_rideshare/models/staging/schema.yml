@@ -1,0 +1,29 @@
+version: 2
+
+models:
+  - name: stg_rides
+    description: "Cleaned and enriched staging view of rideshare data"
+    columns:
+      - name: ride_id
+        description: "Unique ride identifier"
+        tests:
+          - not_null
+      - name: price
+        description: "Ride price in USD"
+        tests:
+          - not_null
+      - name: distance
+        description: "Ride distance in miles"
+        tests:
+          - not_null
+      - name: cab_type
+        description: "Uber or Lyft"
+        tests:
+          - accepted_values:
+              values: ["Uber", "Lyft"]
+      - name: price_per_mile
+        description: "Derived: price / distance"
+      - name: is_surge
+        description: "Whether surge pricing was active"
+      - name: time_of_day
+        description: "Derived time bucket: morning_rush, midday, evening_rush, night, late_night"

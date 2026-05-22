@@ -1,0 +1,6 @@
+# Development & testing
+-r airflow.txt
+-r streamlit.txt
+pytest==8.3.*
+pytest-cov==5.*
+ruff==0.6.*

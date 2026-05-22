@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+venv/
+.venv/
+myenv/
+
+# Environment & Secrets
+.env
+kaggle/kaggle.json
+*.kaggle/
+
+# Airflow
+logs/
+airflow.db
+airflow-webserver.pid
+
+# Data lake files (keep .gitkeep only)
+data/landing/*.parquet
+data/bronze/*.parquet
+data/warehouse/*.duckdb
+data/warehouse/*.wal
+data/raw/
+*.csv
+*.xls
+*.xlsx
+
+# DuckDB
+*.duckdb
+*.duckdb.wal
+
+# dbt
+dbt_rideshare/target/
+dbt_rideshare/dbt_packages/
+dbt_rideshare/logs/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
+
+# Misc
+CACHED
+exporting

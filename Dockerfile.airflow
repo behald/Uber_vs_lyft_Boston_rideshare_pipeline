@@ -1,0 +1,17 @@
+FROM apache/airflow:2.8.1-python3.11
+
+USER root
+RUN apt-get update && apt-get install -y --no-install-recommends gcc curl && \
+    rm -rf /var/lib/apt/lists/*
+
+# Create kaggle config dir
+RUN mkdir -p /home/airflow/.kaggle && chown -R airflow:root /home/airflow/.kaggle
+
+# Ensure data dirs exist
+RUN mkdir -p /opt/airflow/data/{raw,landing,bronze,warehouse} && \
+    chown -R airflow:root /opt/airflow/data
+
+USER airflow
+
+COPY requirements/airflow.txt /tmp/requirements.txt
+RUN pip install --no-cache-dir -r /tmp/requirements.txt

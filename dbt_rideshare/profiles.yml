@@ -1,0 +1,7 @@
+rideshare:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: /opt/airflow/data/warehouse/ridesdb.duckdb
+      threads: 4
